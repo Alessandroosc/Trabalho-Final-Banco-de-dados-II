@@ -1,0 +1,14 @@
+--- VALIDOS ---
+ACEITO:   laudo completo da OS 1
+ACEITO:   laudo minimo, placa antiga
+--- INVALIDOS ---
+RECUSADO: campo obrigatorio faltando (km) [validacao $jsonSchema]
+RECUSADO: tipo errado (km texto) [validacao $jsonSchema]
+RECUSADO: regra minimum (km negativo) [validacao $jsonSchema]
+RECUSADO: regex: placa em minusculas [validacao $jsonSchema]
+RECUSADO: regex: placa com hifen [validacao $jsonSchema]
+RECUSADO: regex: formatos misturados [validacao $jsonSchema]
+RECUSADO: enum: item fora da lista [validacao $jsonSchema]
+RECUSADO: tipo errado: verificado como texto [validacao $jsonSchema]
+RECUSADO: item sem o campo verificado [validacao $jsonSchema]
+RECUSADO: indice unico: segundo laudo da OS 1 [indice unico]
